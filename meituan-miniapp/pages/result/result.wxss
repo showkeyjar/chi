@@ -1,0 +1,70 @@
+.title-sm {
+  font-size: 30rpx;
+  font-weight: 700;
+  color: #3b2602;
+  margin-bottom: 8rpx;
+}
+
+.result-card {
+  border-left: 8rpx solid #f59a2c;
+}
+
+.row-between {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+}
+
+.meal-name {
+  font-size: 32rpx;
+  font-weight: 700;
+  color: #2d1f03;
+}
+
+.price {
+  font-size: 34rpx;
+  font-weight: 800;
+  color: #e15e1a;
+}
+
+.tag-row {
+  margin-top: 10rpx;
+  display: flex;
+  flex-wrap: wrap;
+  gap: 8rpx;
+}
+
+.tag {
+  display: inline-block;
+  background: #fff2d8;
+  color: #8d5f1a;
+  border-radius: 999rpx;
+  padding: 4rpx 14rpx;
+  font-size: 22rpx;
+}
+
+.metric {
+  margin-top: 10rpx;
+  color: #6f4b0f;
+  font-size: 24rpx;
+}
+
+.reason {
+  margin-top: 10rpx;
+  color: #4a3508;
+  font-size: 25rpx;
+  line-height: 1.45;
+}
+
+.action-row {
+  margin-top: 16rpx;
+  display: flex;
+  gap: 12rpx;
+}
+
+.small {
+  font-size: 24rpx;
+  line-height: 1.9;
+  min-height: 58rpx;
+  padding: 0 24rpx;
+}

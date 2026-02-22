@@ -1,0 +1,40 @@
+<view class="container">
+  <view class="card hero">
+    <view class="title">今天吃什么，60 秒解决</view>
+    <view class="subtle mt">AI 会综合营养、券后价和配送时效推荐 Top3</view>
+  </view>
+
+  <view class="card">
+    <view class="field-label">需求描述</view>
+    <textarea
+      class="query-box"
+      placeholder="输入你的需求，例如：30元以内，20分钟送达，不要辣"
+      value="{{query}}"
+      bindinput="onQueryInput"
+    />
+
+    <view class="grid">
+      <view class="field">
+        <view class="field-label">预算上限（元）</view>
+        <input class="input" type="number" value="{{maxBudget}}" bindinput="onInputBudget" />
+      </view>
+      <view class="field">
+        <view class="field-label">蛋白质下限（g）</view>
+        <input class="input" type="number" value="{{minProtein}}" bindinput="onInputProtein" />
+      </view>
+      <view class="field">
+        <view class="field-label">配送时长（分钟）</view>
+        <input class="input" type="number" value="{{maxDeliveryMinutes}}" bindinput="onInputDelivery" />
+      </view>
+      <view class="field checkbox-row">
+        <checkbox-group bindchange="onToggleNoSpicy">
+          <label>
+            <checkbox checked="{{noSpicy}}" value="1" /> 不要辣
+          </label>
+        </checkbox-group>
+      </view>
+    </view>
+
+    <button class="btn-primary" loading="{{loading}}" bindtap="onRecommend">开始智能推荐</button>
+  </view>
+</view>

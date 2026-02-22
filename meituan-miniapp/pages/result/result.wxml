@@ -1,0 +1,31 @@
+<view class="container">
+  <view class="card">
+    <view class="title-sm">推荐来源：{{source === 'glm_rerank' ? 'GLM辅助决策' : '算法直排'}}</view>
+    <view class="subtle">候选池：{{candidatesCount}} 项</view>
+    <view class="subtle" wx:if="{{intentText}}">你的约束：{{intentText}}</view>
+  </view>
+
+  <block wx:if="{{recommendations.length}}">
+    <view class="card result-card" wx:for="{{recommendations}}" wx:for-item="rec" wx:key="index">
+      <view class="row-between">
+        <view class="meal-name">{{rec.item.name}}</view>
+        <view class="price">¥{{rec.estimatedPayable}}</view>
+      </view>
+      <view class="subtle">{{rec.item.storeName}} · {{rec.item.platform}}</view>
+      <view class="tag-row">
+        <text class="tag">{{rec.item.cuisine}}</text>
+        <text class="tag" wx:for="{{rec.item.tags}}" wx:for-item="tag" wx:key="*this">{{tag}}</text>
+      </view>
+      <view class="metric">蛋白 {{rec.item.protein}}g · 热量 {{rec.item.calories}}kcal · 预计 {{rec.item.estimatedDeliveryMinutes}} 分钟</view>
+      <view class="reason">AI理由：{{rec.reason}}</view>
+      <view class="action-row">
+        <button class="btn-ghost small" data-meal-id="{{rec.item.id}}" data-feedback="like" bindtap="onFeedback">喜欢</button>
+        <button class="btn-ghost small" data-meal-id="{{rec.item.id}}" data-feedback="dislike" bindtap="onFeedback">不喜欢</button>
+      </view>
+    </view>
+  </block>
+
+  <view class="card" wx:else>
+    <view class="subtle">暂无推荐结果，请返回重试</view>
+  </view>
+</view>

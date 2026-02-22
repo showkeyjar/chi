@@ -1,0 +1,12 @@
+{
+  "pages": [
+    "pages/index/index",
+    "pages/result/result"
+  ],
+  "window": {
+    "navigationBarTitleText": "AI外卖助手",
+    "navigationBarBackgroundColor": "#f7c948",
+    "navigationBarTextStyle": "black",
+    "backgroundColor": "#fffaf0"
+  }
+}

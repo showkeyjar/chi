@@ -1,0 +1,52 @@
+.hero {
+  margin-top: 12rpx;
+}
+
+.mt {
+  margin-top: 10rpx;
+}
+
+.field-label {
+  font-size: 24rpx;
+  font-weight: 600;
+  color: #6f4b0f;
+  margin-bottom: 10rpx;
+}
+
+.query-box {
+  min-height: 170rpx;
+  border: 2rpx solid #f0d5a3;
+  border-radius: 12rpx;
+  padding: 16rpx;
+  width: 100%;
+  box-sizing: border-box;
+  margin-bottom: 16rpx;
+  background: #fffdf6;
+}
+
+.grid {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 14rpx;
+  margin-bottom: 18rpx;
+}
+
+.field {
+  width: calc(50% - 7rpx);
+}
+
+.input {
+  border: 2rpx solid #f0d5a3;
+  border-radius: 12rpx;
+  padding: 12rpx;
+  background: #fffdf6;
+}
+
+.checkbox-row {
+  display: flex;
+  align-items: center;
+}
+
+.btn-primary {
+  margin-top: 4rpx;
+}
